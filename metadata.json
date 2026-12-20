@@ -1,0 +1,8 @@
+{
+  "name": "v2 Copy of Autonomy: Weekly Auto-Gen",
+  "description": "An automated system that generates a week's worth of viral Facebook posts and photorealistic reference-based images every 7 days.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
